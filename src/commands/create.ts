@@ -10,8 +10,6 @@ import { ProjectOptions } from '../types';
 
 export async function createPushApp(projectName?: string, options?: any) {
   try {
-    console.log(chalk.cyan('\n🚀 Welcome to Create Universal App!\n'));
-
     // Get project configuration from user
     const projectOptions = await getProjectOptions(projectName, options);
 
@@ -43,13 +41,20 @@ export async function createPushApp(projectName?: string, options?: any) {
     // Install dependencies
     await installDependencies(projectOptions);
 
-    console.log(chalk.green.bold('\n🎉 Project created successfully!\n'));
-    console.log(chalk.blue('Next steps:'));
-    console.log(chalk.gray(`   cd ${projectOptions.projectName}`));
-    console.log(chalk.gray(`   npm run dev`));
-    console.log(chalk.blue('\n📚 Push Chain Integration:'));
-    console.log(chalk.gray('   Check out the generated files to see how PushChain is integrated'));
-    console.log(chalk.gray('   Look at the example components and hooks in your new project\n'));
+    console.log(chalk.green(`
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    `));
+    console.log(chalk.green.bold(`                                🎉 SUCCESS! Project Created! 🎉                               `));
+    console.log(chalk.cyan(`                         Your Push Chain Universal App is ready to go!                        `));
+    console.log(chalk.green(`
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    `));
+    
+    console.log(chalk.blue.bold('\n🚀 Next Steps:'));
+    console.log(chalk.white(`   cd ${projectOptions.projectName}`));
+    console.log(chalk.white(`   npm run dev`));
+    
+    console.log(chalk.green('\n   Happy Building! 🚀✨\n'));
 
   } catch (error) {
     console.error(chalk.red('❌ Error creating project:'), error);

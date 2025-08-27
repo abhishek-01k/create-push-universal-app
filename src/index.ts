@@ -4,15 +4,19 @@ import { program } from 'commander';
 import chalk from 'chalk';
 import { createPushApp } from './commands/create';
 
-console.log(chalk.blue.bold(`
-┌─────────────────────────────────────┐
-│      Create Universal App CLI       │
-│    Scaffold Push Chain Applications │
-└─────────────────────────────────────┘
+console.log(chalk.cyan.bold(`
+    $$$$$$\\                        $$\\             $$$$$$\\  $$\\                 $$\\           
+    $$  __$$\\                       $$ |           $$  __$$\\ $$ |                $$\\          
+    $$ /  $$ |$$\\   $$\\  $$$$$$$\\   $$$$$$$\\       $$ /  \\__|$$$$$$$\\   $$$$$$\\  $$ |$$$$$$$\\  
+    $$$$$$$  |$$ |  $$ |$$  _____|  $$  __$$\\      $$ |      $$  __$$\\  \\____$$\\ $$ |$$  __$$\\ 
+    $$  ____/ $$ |  $$ |\\$$$$$$\\    $$ |  $$ |     $$ |      $$ |  $$ | $$$$$$$ |$$ |$$ |  $$ |
+    $$ |      $$ |  $$ | \\____$$\\   $$ |  $$ |     $$ |  $$\\ $$ |  $$ |$$  __$$ |$$ |$$ |  $$ |
+    $$ |      \\$$$$$$  |$$$$$$$  |  $$ |  $$ |     \\$$$$$$  |$$ |  $$ |\\$$$$$$$ |$$ |$$ |  $$ |
+    \\__|       \\______/ \\_______/   \\__|  \\__|      \\______/ \\__|  \\__| \\_______|\\__|\\__|  \\__|
 `));
 
 program
-  .name('create-universal-app')
+  .name('create-push-universal-app')
   .description('CLI tool to scaffold Push Chain universal applications')
   .version('1.0.0');
 
