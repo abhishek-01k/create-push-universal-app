@@ -1,0 +1,59 @@
+# Source files
+src/
+tsconfig.json
+tsx.config.js
+
+# Development files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Testing
+test/
+tests/
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+.coverage/
+.nyc_output
+
+# Template test directories
+my-react-app/
+test-push-app/
+test-app/
+my-test-app/
+my-vite-app/
+
+# Development dependencies
+node_modules/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.tgz
+*.tar.gz
